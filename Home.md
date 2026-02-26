@@ -55,5 +55,5 @@ The software is Arduino, using lvgl graphics library to implement the UI. The UI
 <img src="https://github.com/cburns42/HamClockCYD/blob/main/images/ToolsTab.png" width="400">
 
 5.	Connect the RTC and the Temperature sensor to the Extended IO port (I2C connection
-<img src="https://github.com/cburns42/HamClockCYD/blob/main/images/HamClock.png" width="400">
+<img src="https://github.com/cburns42/HamClockCYD/blob/main/images/HamClock.png" width="500">
 
